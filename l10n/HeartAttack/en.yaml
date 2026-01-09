@@ -1,6 +1,7 @@
 page_name: Heart Attack
 page_description: Good luck.
 
+settings_groupName: Setings
 deathChance_name: Chance to Die (1 in N)
 deathChance_desc: |
   The chance is rolled once a minute.
