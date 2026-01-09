@@ -1,0 +1,3 @@
+PLAYER: scripts/HeartAttack/player.lua
+
+MENU: scripts/HeartAttack/settingsMenu.lua
